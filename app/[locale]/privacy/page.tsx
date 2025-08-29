@@ -81,7 +81,7 @@ export default function PrivacyPage({ params }: PrivacyPageProps) {
                   <li><strong>Analytics</strong>: Anonymous usage statistics to improve the app</li>
                 </ul>
 
-                <h2>Children's Privacy</h2>
+                <h2>Children&apos;s Privacy</h2>
                 <p>EchoJar Diary is intended for users 13 years and older. We do not knowingly collect information from children under 13.</p>
 
                 <h2>International Users</h2>

@@ -81,7 +81,7 @@ export default function TermsPage({ params }: TermsPageProps) {
                 <p>While we strive to provide reliable service, we cannot guarantee 100% uptime. The service may be temporarily unavailable due to maintenance, updates, or technical issues.</p>
 
                 <h2>Limitation of Liability</h2>
-                <p>EchoJar Diary is provided "as is" without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of the service.</p>
+                <p>EchoJar Diary is provided &quot;as is&quot; without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of the service.</p>
 
                 <h2>Termination</h2>
                 <p>You may terminate your account at any time by deleting the app and your account. We reserve the right to suspend or terminate accounts that violate these terms.</p>
@@ -140,7 +140,7 @@ export default function TermsPage({ params }: TermsPageProps) {
                 <p>虽然我们努力提供可靠的服务，但无法保证100%的正常运行时间。由于维护、更新或技术问题，服务可能暂时不可用。</p>
 
                 <h2>责任限制</h2>
-                <p>EchoJar Diary按"现状"提供，不提供任何形式的保证。我们不对因使用服务而产生的任何间接、偶然或后果性损害承担责任。</p>
+                <p>EchoJar Diary按&quot;现状&quot;提供，不提供任何形式的保证。我们不对因使用服务而产生的任何间接、偶然或后果性损害承担责任。</p>
 
                 <h2>终止</h2>
                 <p>您可以随时通过删除应用和账户来终止您的账户。我们保留暂停或终止违反这些条款的账户的权利。</p>
